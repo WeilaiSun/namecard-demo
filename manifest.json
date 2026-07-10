@@ -1,0 +1,24 @@
+{
+  "name": "未来·大圣 | 个人名片",
+  "short_name": "大圣名片",
+  "description": "内容营销经理 & 前广告导演",
+  "start_url": "/namecard-demo/",
+  "scope": "/namecard-demo/",
+  "display": "standalone",
+  "theme_color": "#1a1a2e",
+  "background_color": "#0a0a0a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

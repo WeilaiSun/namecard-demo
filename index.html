@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="manifest" href="manifest.json">
   <title>未来·大圣 | 个人名片</title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -180,5 +182,10 @@
       <span class="deploy-badge">⚡ GitHub Pages</span>
     </div>
   </div>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
 </body>
 </html>
