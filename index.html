@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>未来·大圣 | 个人名片</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+      font-family: 'Georgia', 'KaiTi', 'Microsoft YaHei', serif;
+      padding: 20px;
+    }
+
+    .card {
+      background: #fafafa;
+      border-radius: 16px;
+      padding: 48px 40px 36px;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 20px 60px rgba(0, 201, 182, 0.15), 0 4px 12px rgba(0, 0, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* 顶部装饰条 */
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #00C9B6, #00796B, #C9A96E);
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #00C9B6, #00796B);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .name {
+      font-size: 28px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 4px;
+      letter-spacing: 2px;
+    }
+
+    .title {
+      font-size: 14px;
+      color: #00796B;
+      font-weight: 600;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, #C9A96E, transparent);
+      margin-bottom: 20px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 24px;
+    }
+
+    .info-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .info-label {
+      font-size: 11px;
+      color: #999;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+
+    .info-value {
+      font-size: 14px;
+      color: #333;
+      font-weight: 500;
+    }
+
+    .brands {
+      margin-top: 20px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-tag {
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: #f0f8f7;
+      color: #00796B;
+      border: 1px solid #d0e8e4;
+    }
+
+    .footer {
+      margin-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .contact {
+      font-size: 12px;
+      color: #888;
+    }
+
+    .deploy-badge {
+      font-size: 10px;
+      padding: 3px 10px;
+      border-radius: 12px;
+      background: #1a1a2e;
+      color: #00C9B6;
+      font-family: monospace;
+    }
+
+    /* 响应式 */
+    @media (max-width: 500px) {
+      .card { padding: 32px 24px 28px; }
+      .info-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">🐵</div>
+    <div class="name">未来·大圣</div>
+    <div class="title">内容营销经理 & 前广告导演</div>
+
+    <div class="divider"></div>
+
+    <div class="info-grid">
+      <div class="info-item">
+        <span class="info-label">负责品牌</span>
+        <span class="info-value">双心 / 奥泰灵</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">核心渠道</span>
+        <span class="info-value">小红书 / 抖音 / B站</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">团队规模</span>
+        <span class="info-value">5 人全职 + 30+ 创作者</span>
+      </div>
+      <div class="info-item">
+        <span class="info-label">核心能力</span>
+        <span class="info-value">全链路营销 · AI 自动化</span>
+      </div>
+    </div>
+
+    <div class="brands">
+      <span class="brand-tag">保健品</span>
+      <span class="brand-tag">电商运营</span>
+      <span class="brand-tag">内容创作</span>
+      <span class="brand-tag">AI 编程</span>
+    </div>
+
+    <div class="footer">
+      <span class="contact">📧 hermes@weilai.dev</span>
+      <span class="deploy-badge">⚡ GitHub Pages</span>
+    </div>
+  </div>
+</body>
+</html>
